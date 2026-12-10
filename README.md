@@ -24,8 +24,7 @@ Hi! I'm **Colin Chan**. I work on AI and machine learning systems spanning multi
 | :--- | :--- |
 | **[Questions-as-Codes](https://github.com/ColinChan1366/Questions-as-Codes)** | Training-free Question-Code Verification (QCV) for correcting multimodal reasoning at test time *(AAAI 2027)*. |
 | **[ColumbiaValley](https://github.com/ColinChan1366/ColumbiaValley)** | Multi-agent simulation inspired by Generative Agents with online GRPO reinforcement learning and interactive replay UI. |
-| **[Show_and_Tell_DEMO](https://github.com/ColinChan1366/Show_and_Tell_DEMO)** | Neural image captioning with attention and bidirectional RNN extensions (Docker + TensorFlow GPU). |
-| **[Enhancing-CTR-Predictions-through-a-Data-Clean-Room](https://github.com/ColinChan1366/Enhancing-CTR-Predictions-through-a-Data-Clean-Room)** | Privacy-preserving synthetic data clean room for CTR prediction. |
+| **[Fine-tuned-neural-image-captioner](https://github.com/ColinChan1366/Fine-tuned-Show-and-Tell-neural-image-captioner)** | Neural image captioning with attention and bidirectional RNN extensions (Docker + TensorFlow GPU). |
 | **[Deep_learning_Derivatives](https://github.com/ColinChan1366/Deep_learning_Derivatives)** | Comparative study of CNN-LSTM, Transformer, CNN, LSTM, and DNN for Monte Carlo basket option pricing. |
 
 ---
