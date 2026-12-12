@@ -18,6 +18,12 @@
         .trail{animation:run 6s linear infinite}
         .ring{animation:spin 18s linear infinite}
       }
+    .compact { display: none; }
+      @media (max-width: 540px) {
+        .compact { display: inline; }
+        .wide { display: none; }
+        text.heading { font-size: 43px; }
+      }
     </style>
   </defs>
   <rect x=".75" y=".75" width="918.5" height="152.5" rx="14" fill="#080e21" stroke="url(#edge)" stroke-width="1.5"/>
@@ -59,8 +65,9 @@
   </g>
   <rect x="227" y="18" width="1" height="118" fill="url(#rule)"/>
   <g font-family="Helvetica, Arial, sans-serif">
-    <text x="257" y="71" font-size="35" font-weight="700" letter-spacing="-.85" fill="#f2f7ff">Neural image captioning</text>
-    <text x="258" y="108" font-size="22" fill="#b7c9e4">Attention <tspan fill="#48dcff">·</tspan> CNN fine-tuning <tspan fill="#48dcff">·</tspan> BiRNN</text>
+    <text class="heading" x="257" y="71" font-size="35" font-weight="700" letter-spacing="-.85" fill="#f2f7ff">Neural image captioning</text>
+    <text class="compact" x="257" y="115" font-size="32" fill="#c1d4ef">Attention · CNN · BiRNN</text>
+    <text class="wide" x="258" y="108" font-size="22" fill="#b7c9e4">Attention <tspan fill="#48dcff">·</tspan> CNN fine-tuning <tspan fill="#48dcff">·</tspan> BiRNN</text>
   </g>
   <g transform="translate(865 77)" stroke="#48dcff">
     <circle r="23" fill="#48dcff" fill-opacity=".06" stroke-opacity=".38" stroke-width="1.5"/>
